@@ -1,0 +1,124 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #fdfbfb, #ebedee);
+  color: #333;
+}
+
+/* Title */
+h1, h2 {
+  text-align: center;
+  color: #444;
+  margin-top: 20px;
+  font-weight: 600;
+}
+
+/* Search bar */
+#search {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 15px;
+  width: 300px;
+  border-radius: 25px;
+  border: 2px solid #aaa;
+  outline: none;
+  transition: 0.3s;
+}
+#search:focus {
+  border-color: #ff6b81;
+  box-shadow: 0 0 8px #ff6b81;
+}
+
+/* Products */
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin: 20px;
+}
+
+.product {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 15px;
+  width: 220px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+.product:hover {
+  transform: scale(1.05);
+}
+.product img {
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.product h3 {
+  color: #222;
+  margin: 10px 0;
+}
+.product p {
+  color: #666;
+  font-size: 14px;
+}
+
+/* Buttons */
+button {
+  padding: 8px 15px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #ff6b81, #ff4757);
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background: linear-gradient(135deg, #ff4757, #ff6b81);
+  box-shadow: 0 4px 10px rgba(255, 71, 87, 0.5);
+}
+
+/* Cart */
+#cart {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin: 20px;
+}
+.cart-item {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  padding: 15px;
+  width: 350px;
+  text-align: center;
+}
+.cart-item h4 {
+  margin: 5px 0;
+  color: #111;
+}
+.cart-item p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #444;
+}
+.cart-item button {
+  margin: 5px;
+  background: linear-gradient(135deg, #6a7077, #555662);
+}
+.cart-item button:hover {
+  background: linear-gradient(135deg, #6a7077, #555662);
+  box-shadow: 0 4px 10px rgba(157, 82, 118, 0.5);
+}
+
+/* Total */
+h3 {
+  text-align: center;
+  color: #ff4757;
+  font-size: 20px;
+  font-weight: bold;
+}
